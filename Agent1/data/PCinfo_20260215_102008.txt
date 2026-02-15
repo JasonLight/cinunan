@@ -1,0 +1,8 @@
+Timestamp: 02/15/2026 10:20:10
+Computer Name: DESKTOP-Q2VUOO0
+OS Name: Microsoft Windows 11 家用版
+OS Version: 10.0.26200
+CPU: 13th Gen Intel(R) Core(TM) i5-1335U
+Total Memory (GB): 7.69
+C: Drive Free Space (GB): 53.65
+C: Drive Total Size (GB): 237.37
